@@ -137,6 +137,3 @@ I'm interested in opportunities related to:
 
 Feel free to explore my repositories and connect with me.
 
----
-
-⭐ If you find my cybersecurity projects useful, feel free to star the repository.
