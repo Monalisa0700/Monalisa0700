@@ -2,7 +2,7 @@
 
 ### Security Operations Engineer | Detection Engineering | Threat Hunting
 
-🔐 Security Operations Engineer with **2.8+ years of experience** in SOC operations, security monitoring, detection engineering, and threat hunting.
+🔐 Security Operations Engineer with 3 years of experience in SOC operations, security monitoring, detection engineering, and threat hunting.
 
 I work with security telemetry to identify suspicious activity, investigate alerts, improve detections, and reduce false positives.
 
